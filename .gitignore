@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Model files and cache
+*.pth
+*.pt
+*.safetensors
+.cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
